@@ -1,6 +1,6 @@
 The datasets described in research [Diego Minatel, Alan Valejo and Alneu de Andrade Lopes. Trajectory network assessment based on analysis of stay points cluster. (submitted paper)].
 
-Click [here.](https://github.com/diegominatel/databases/blob/master/datasets.zip) to download.
+Click [here](https://github.com/diegominatel/databases/blob/master/datasets.zip) to download.
 
 ## Details datasets
 The table below describes details of datasets.
